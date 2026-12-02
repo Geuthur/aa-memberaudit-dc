@@ -40,6 +40,7 @@ Section Order:
 - Internal: The frontend API calls are split by area into `Api/calls/{doctrines,overview,corporation,manage}.ts`, each with its own query keys, replacing `Api/ApiCalls.ts` and `Api/query.ts`.
 - Internal: eslint now enforces the import order React, third party, `@/`, styles (CSS imports via `@/` belong to `// Styles`); the remaining relative imports in `frontend/src` use `@/`.
 - CI: checks run only on pull requests and pushes to `master`; the separate PyPI build test workflow is removed, `release.yml` builds the package on release
+- CI: Python tests run on 3.12 to 3.14 (3.10 and 3.11 dropped) and also against MySQL 9.7
 
 ### Removed
 
