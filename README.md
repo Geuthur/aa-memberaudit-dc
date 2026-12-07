@@ -79,7 +79,7 @@ This app has no periodic tasks, so nothing is added to `CELERYBEAT_SCHEDULE`. It
 ### 3. Migrate and collect static files
 
 ```shell
-python manage.py migrate
+python manage.py migrate madc
 python manage.py collectstatic --noinput
 ```
 
@@ -139,7 +139,7 @@ All settings are optional and go into `local.py`.
 
 ```shell
 pip install -U aa-memberaudit-dc
-python manage.py migrate
+python manage.py migrate madc
 python manage.py collectstatic --noinput
 ```
 
