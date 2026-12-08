@@ -60,6 +60,8 @@ when the request is ready for review.
 
 This app supports full translation, with all translations managed on my [Weblate] instance. If you would like to contribute or improve an existing translation, please feel free to register and get started.
 
+The texts of the app live in `frontend/i18n/<lng>/translation.json`. The scanner (`npm run buildTranslations` in `frontend/`) maintains only the English template, where the key is the text. The shared frontend components (tables, modals, menu, loaders) come from the npm package [aa-geuthur-react](https://github.com/Geuthur/aa-geuthur-react), which brings its own texts.
+
 ## Development<a name="development"></a>
 
 ### Licence<a name="licence"></a>
