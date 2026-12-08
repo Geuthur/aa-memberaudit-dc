@@ -33,7 +33,7 @@ dynamic = [
 ]
 dependencies = [
     "aa-memberaudit>=3.16",
-    "allianceauth>=5.2",
+    "allianceauth>=5.5",
     "allianceauth-app-utils>=1.33",
     "django-eveuniverse>=2.1",
     "django-ninja>=1.5,<2",

@@ -35,6 +35,7 @@ Section Order:
 
 ### Changed
 
+- Requires Alliance Auth 5.5 or newer
 - Frontend: aa-geuthur-react 2.0.0
 - README: new layout with feature table, step-by-step installation, permission and settings tables with current defaults and an update guide
 - The menu entry now uses the `AA_DC_APP_NAME` setting (default "Doctrine Checker"); it was ignored before. The entry is no longer translated.
