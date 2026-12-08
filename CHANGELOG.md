@@ -35,6 +35,7 @@ Section Order:
 
 ### Changed
 
+- Requires Alliance Auth 5.5 or newer
 - Frontend: aa-geuthur-react 2.0.0
 - The menu entry now uses the `AA_DC_APP_NAME` setting (default "Doctrine Checker"); it was ignored before. The entry is no longer translated.
 - Internal: i18next 27, react-i18next 18, stylelint 18 and stylelint-config-standard 41; the pre-commit stylelint hook sets `--config-basedir` because stylelint 18 no longer loads `extends` from global `node_modules`. Missing plural forms in a language now fall back to that language's `_other` form instead of English (no plural keys in this app).
