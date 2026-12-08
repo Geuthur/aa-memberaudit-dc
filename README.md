@@ -53,7 +53,7 @@ ______________________________________________________________________
 ## 📦 Installation
 
 > [!IMPORTANT]
-> **Requirements:** Alliance Auth **5.2** or newer, Python 3.12 to 3.14 and [Member Audit](https://pypi.org/project/aa-memberaudit/) **3.16** or newer, installed and working.
+> **Requirements:** Alliance Auth **5.5** or newer, Python 3.12 to 3.14 and [Member Audit](https://pypi.org/project/aa-memberaudit/) **3.16** or newer, installed and working.
 > `django-eveuniverse`, `allianceauth-app-utils` and `django-ninja` are installed automatically.
 
 ### 1. Install the package
