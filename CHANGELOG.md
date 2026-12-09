@@ -35,6 +35,7 @@ Section Order:
 
 ### Changed
 
+- Import `User` and `Permission` from `allianceauth.authentication.models` instead of `django.contrib.auth.models`
 - Requires Alliance Auth 5.5 or newer
 - Frontend: aa-geuthur-react 2.0.0
 - README: new layout with feature table, step-by-step installation, permission and settings tables with current defaults and an update guide
