@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: AA Memberaudit Doctrine Checker\n"
 "Report-Msgid-Bugs-To: https://weblate.geuthur.de/projects/alliance-auth/aa-memberaudit-dc/\n"
-"POT-Creation-Date: 2026-11-20 21:08+0100\n"
+"POT-Creation-Date: 2026-12-09 13:37+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -76,10 +76,6 @@ msgstr ""
 msgid "Skilllist: {name} deleted"
 msgstr ""
 
-#: madc/auth_hooks.py:22 madc/views.py:26
-msgid "Doctrine Checker"
-msgstr ""
-
 #: madc/forms.py:49
 msgid "Skill list cannot be empty."
 msgstr ""
@@ -96,23 +92,23 @@ msgstr ""
 msgid "A skill plan with the name '{}' already exists. Please choose a different name."
 msgstr ""
 
-#: madc/models/general.py:26
+#: madc/models/general.py:28
 msgid "Can access this app, Memberaudit Doctrine Checker."
 msgstr ""
 
-#: madc/models/general.py:30
+#: madc/models/general.py:32
 msgid "Can view Characters from own Corporation, Memberaudit Doctrine Checker."
 msgstr ""
 
-#: madc/models/general.py:36
+#: madc/models/general.py:38
 msgid "Can view Characters from own Alliance, Memberaudit Doctrine Checker."
 msgstr ""
 
-#: madc/models/general.py:39
+#: madc/models/general.py:41
 msgid "Can manage this app, Memberaudit Doctrine Checker."
 msgstr ""
 
-#: madc/models/general.py:42
+#: madc/models/general.py:44
 msgid "Gives full access to this app, Memberaudit Doctrine Checker."
 msgstr ""
 
@@ -153,4 +149,8 @@ msgstr ""
 
 #: madc/models/skillchecker.py:65
 msgid "Category of the skill list, used for grouping."
+msgstr ""
+
+#: madc/views.py:26
+msgid "Doctrine Checker"
 msgstr ""

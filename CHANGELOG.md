@@ -28,6 +28,12 @@ Section Order:
 
 <!-- Your changes go here -->
 
+## [0.6.0] - 2026-12-09
+
+### Added
+
+- Slovak translation
+
 ### Fixed
 
 - Security (dev only): `i18next-scanner` uses the app's i18next through `overrides` instead of its bundled i18next 23 (GHSA-6jcc-5g8w-32mx); new plural keys get `_one`/`_other` instead of `_plural`; minimatch 11.0.10 (GHSA-3924-r96c-gp9w)
@@ -36,7 +42,7 @@ Section Order:
 ### Changed
 
 - Import `User` and `Permission` from `allianceauth.authentication.models` instead of `django.contrib.auth.models`
-- Requires Alliance Auth 5.5 or newer
+- Requires Alliance Auth 5.5 or newer and Python 3.12 or newer
 - Frontend: aa-geuthur-react 2.0.0
 - README: new layout with feature table, step-by-step installation, permission and settings tables with current defaults and an update guide
 - The menu entry now uses the `AA_DC_APP_NAME` setting (default "Doctrine Checker"); it was ignored before. The entry is no longer translated.
@@ -44,16 +50,12 @@ Section Order:
 - Internal: Node 26 in CI and pre-commit, npm packages updated (jsdom 31, jest-dom 8); stylelint 17, i18next 26, react-i18next 17 and TypeScript 5.9 stay.
 - Internal: The frontend API calls are split by area into `Api/calls/{doctrines,overview,corporation,manage}.ts`, each with its own query keys, replacing `Api/ApiCalls.ts` and `Api/query.ts`.
 - Internal: eslint now enforces the import order React, third party, `@/`, styles (CSS imports via `@/` belong to `// Styles`); the remaining relative imports in `frontend/src` use `@/`.
-- CI: checks run only on pull requests and pushes to `master`; the separate PyPI build test workflow is removed, `release.yml` builds the package on release
-- CI: Python tests run on 3.12 to 3.14 (3.10 and 3.11 dropped) and also against MySQL 9.7
-- Requires Python 3.12 or newer
-- pre-commit targets Python 3.12 (pyupgrade, black, blacken-docs, pylint), `tox.ini` no longer lists Python 3.11
+- CI: checks run only on pull requests and pushes to `master`, the PyPI build test workflow is removed, Python tests run on 3.12 to 3.14 and against MySQL 9.7; pre-commit targets Python 3.12
 
 ### Removed
 
 - Internal: Unused `madc/decorators.py` (`log_timing`) with its test, and the empty `madc/tasks.py` and `madc/templatetags` stubs.
-- Internal: Unused `IS_TESTING` constant in `madc/app_settings.py`.
-- Internal: Unused `EVE_BASE_URL`, `EVE_API_URL`, `EVE_BASE_URL_REGEX` and `AA_MADC_TASKS_TIME_LIMIT` in `madc/app_settings.py`.
+- Internal: Unused settings `IS_TESTING`, `EVE_BASE_URL`, `EVE_API_URL`, `EVE_BASE_URL_REGEX` and `AA_MADC_TASKS_TIME_LIMIT` in `madc/app_settings.py`.
 
 ## [0.5.0] - 2026-11-20
 
@@ -332,4 +334,5 @@ Section Order:
 [0.3.4]: https://github.com/Geuthur/aa-memberaudit-dc/compare/v0.3.3...v0.3.4 "v0.3.4"
 [0.4.0]: https://github.com/Geuthur/aa-memberaudit-dc/compare/v0.3.4...v0.4.0 "v0.4.0"
 [0.5.0]: https://github.com/Geuthur/aa-memberaudit-dc/compare/v0.4.0...v0.5.0 "v0.5.0"
-[in development]: https://github.com/Geuthur/aa-memberaudit-dc/compare/v0.5.0...HEAD "In Development"
+[0.6.0]: https://github.com/Geuthur/aa-memberaudit-dc/compare/v0.5.0...v0.6.0 "v0.6.0"
+[in development]: https://github.com/Geuthur/aa-memberaudit-dc/compare/v0.6.0...HEAD "In Development"
