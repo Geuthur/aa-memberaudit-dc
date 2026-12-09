@@ -1,9 +1,11 @@
 # Standard Library
 
 # Django
-from django.contrib.auth.models import Permission
 from django.db import models
 from django.utils.translation import gettext_lazy as _
+
+# Alliance Auth
+from allianceauth.authentication.models import Permission
 
 # Alliance Auth (External Libs)
 from app_utils.django import users_with_permission

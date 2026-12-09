@@ -3,11 +3,10 @@ import json
 from hashlib import md5
 
 # Django
-from django.contrib.auth.models import User
 from django.core.cache import cache
 
 # Alliance Auth
-from allianceauth.authentication.models import CharacterOwnership
+from allianceauth.authentication.models import CharacterOwnership, User
 
 # Alliance Auth (External Libs)
 from memberaudit.models import CharacterSkill
