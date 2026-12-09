@@ -28,24 +28,18 @@ Section Order:
 
 <!-- Your changes go here -->
 
-### Added
-
-- Test: the English translation template must not contain `_plural` keys or a plain key next to its `_one`/`_other` forms (Weblate reports them as duplicate strings)
-
-### Fixed
-
-- [FIX] Log entries show the calling module again (e.g. `madc.tasks`) instead of `madc.providers` for every message: `AppLogger` names each entry after the module it comes from
-
 ## [0.6.0] - 2026-12-09
 
 ### Added
 
 - Slovak translation
+- Test: the English translation template must not contain `_plural` keys or a plain key next to its `_one`/`_other` forms (Weblate reports them as duplicate strings)
 
 ### Fixed
 
 - Security (dev only): `i18next-scanner` uses the app's i18next through `overrides` instead of its bundled i18next 23 (GHSA-6jcc-5g8w-32mx); new plural keys get `_one`/`_other` instead of `_plural`; minimatch 11.0.10 (GHSA-3924-r96c-gp9w)
 - React Query no longer retries 403, 404 and other 4xx answers three times, so the error shows at once instead of after about seven seconds (`createQueryClient` of `aa-geuthur-react` `^1.7.0`)
+- Log entries show the calling module again (e.g. `madc.tasks`) instead of `madc.providers` for every message: `AppLogger` names each entry after the module it comes from
 
 ### Changed
 
