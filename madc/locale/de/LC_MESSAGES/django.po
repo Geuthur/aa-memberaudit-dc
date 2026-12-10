@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: AA Memberaudit Doctrine Checker\n"
 "Report-Msgid-Bugs-To: https://weblate.geuthur.de/projects/alliance-auth/aa-"
 "memberaudit-dc/\n"
-"POT-Creation-Date: 2026-11-20 21:08+0100\n"
+"POT-Creation-Date: 2026-12-09 13:37+0100\n"
 "PO-Revision-Date: 2026-11-23 06:20+0000\n"
 "Last-Translator: Geuthur <devgeuthur@gmail.com>\n"
 "Language-Team: German <https://weblate.geuthur.de/projects/allianceauth/aa-"
@@ -61,9 +61,6 @@ msgstr "Ihr Skill Plan ist leer. Bitte fügen Sie Skills hinzu."
 #, python-brace-format
 msgid "Skilllist: {name} deleted"
 msgstr "Skillliste {name} gelöscht"
-
-msgid "Doctrine Checker"
-msgstr "Doktrin Prüfer"
 
 msgid "Skill list cannot be empty."
 msgstr "Skill Liste darf nicht leer sein."
@@ -133,6 +130,9 @@ msgstr "Kategorie"
 
 msgid "Category of the skill list, used for grouping."
 msgstr "Kategorie der Skill Liste, die zur Gruppierung verwendet wird."
+
+msgid "Doctrine Checker"
+msgstr "Doktrin Prüfer"
 
 #~ msgid "Delete Skill Plan"
 #~ msgstr "Lösche Skill Plan"
