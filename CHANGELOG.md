@@ -28,9 +28,11 @@ Section Order:
 
 <!-- Your changes go here -->
 
+## [0.7.0] - 2026-12-20
+
 ### Fixed
 
-- [FIX] Weblate project slug in `.make/config.ini` is `allianceauth` (was `alliance-auth`), so `Report-Msgid-Bugs-To` in the translation files points to the right Weblate page
+- Weblate project slug in `.make/config.ini` is `allianceauth` (was `alliance-auth`), so `Report-Msgid-Bugs-To` in the translation files points to the right Weblate page
 
 ### Changed
 
@@ -345,4 +347,5 @@ Section Order:
 [0.4.0]: https://github.com/Geuthur/aa-memberaudit-dc/compare/v0.3.4...v0.4.0 "v0.4.0"
 [0.5.0]: https://github.com/Geuthur/aa-memberaudit-dc/compare/v0.4.0...v0.5.0 "v0.5.0"
 [0.6.0]: https://github.com/Geuthur/aa-memberaudit-dc/compare/v0.5.0...v0.6.0 "v0.6.0"
-[in development]: https://github.com/Geuthur/aa-memberaudit-dc/compare/v0.6.0...HEAD "In Development"
+[0.7.0]: https://github.com/Geuthur/aa-memberaudit-dc/compare/v0.6.0...v0.7.0 "v0.7.0"
+[in development]: https://github.com/Geuthur/aa-memberaudit-dc/compare/v0.7.0...HEAD "In Development"
