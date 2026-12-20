@@ -26,8 +26,8 @@
     "file": "react/js/rolldown-runtime-Dl_DZoUm.js",
     "name": "rolldown-runtime"
   },
-  "_vendor-DyKk0Cpc.js": {
-    "file": "react/js/vendor-DyKk0Cpc.js",
+  "_vendor-DtyenSoU.js": {
+    "file": "react/js/vendor-DtyenSoU.js",
     "name": "vendor",
     "imports": [
       "_rolldown-runtime-Dl_DZoUm.js",
@@ -37,19 +37,19 @@
     ]
   },
   "index.html": {
-    "file": "react/js/index-DievxQAQ.js",
+    "file": "react/js/index-CEKnWXTd.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
     "imports": [
       "_rolldown-runtime-Dl_DZoUm.js",
       "_bootstrap-libs-DIrozOLO.js",
-      "_vendor-DyKk0Cpc.js",
+      "_vendor-DtyenSoU.js",
       "_react-libs-CnwVqD8-.js",
       "_lang-libs-BC9AZasN.js"
     ],
     "css": [
-      "react/css/index-CbVk7Rxy.css"
+      "react/css/index-CnsIxW2u.css"
     ]
   }
 }
