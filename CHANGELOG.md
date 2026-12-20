@@ -28,6 +28,14 @@ Section Order:
 
 <!-- Your changes go here -->
 
+### Fixed
+
+- Dark blue buttons have readable text in the light theme
+
+### Changed
+
+- Frontend: aa-geuthur-react 2.1.0, more contrast for small texts, tables can be sorted with the keyboard
+
 ## [0.7.0] - 2026-12-20
 
 ### Fixed
