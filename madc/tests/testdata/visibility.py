@@ -2,6 +2,7 @@
 
 # Third Party
 # AA EVE SDE Factory
+# Alliance Auth (External Libs)
 from evesde_factory.allianceauth import (
     EveAllianceInfoFactory,
     EveCharacterFactory,

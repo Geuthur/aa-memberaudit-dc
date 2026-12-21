@@ -17,9 +17,7 @@ from madc import __version__
 
 @login_required
 @permissions_required(["madc.basic_access"])
-def react_base(
-    request: WSGIRequest, *args, **kwargs
-):  # pylint: disable=unused-argument
+def react_base(request: WSGIRequest, *args, **kwargs):  # pylint: disable=unused-argument
     """React Frontend SPA Base View."""
     context = {
         "app_name": "madc",
@@ -29,9 +27,7 @@ def react_base(
     return render(request, "madc/react_madc.html", context=context)
 
 
-def legacy_redirect(
-    request: WSGIRequest, pk: int = 0, page: str = ""
-):  # pylint: disable=unused-argument
+def legacy_redirect(request: WSGIRequest, pk: int = 0, page: str = ""):  # pylint: disable=unused-argument
     """Redirect a URL of the former template pages to its React page."""
     url = reverse("madc:react_base")
     if page:
