@@ -2,10 +2,11 @@
 
 # Third Party
 # AA EVE SDE Factory
-from evesde_factory.allianceauth import UserFactory
-
 # Alliance Auth
 from allianceauth.eveonline.models import EveCharacter, EveCorporationInfo
+
+# Alliance Auth (External Libs)
+from evesde_factory.allianceauth import UserFactory
 
 # AA Memberaudit Doctrine Checker
 from madc.models import SkillList

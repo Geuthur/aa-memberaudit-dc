@@ -3,13 +3,13 @@
 # Standard Library
 from http import HTTPStatus
 
-# Third Party
-# AA EVE SDE Factory
-from evesde_factory.allianceauth import UserFactory
-
 # Django
 from django.core.cache import cache
 from django.urls import reverse
+
+# Alliance Auth (External Libs)
+# AA EVE SDE Factory
+from evesde_factory.allianceauth import UserFactory
 
 # AA Memberaudit Doctrine Checker
 from madc.tests import AuthTestCase

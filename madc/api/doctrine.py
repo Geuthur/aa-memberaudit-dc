@@ -120,9 +120,9 @@ class DoctrineApiEndpoints:
             for character_data in skills_list.values():
                 for name, doctrine in character_data["doctrines"].items():
                     if name in visibles:
-                        doctrines_by_character[character_data["character_id"]][
-                            name
-                        ] = doctrine
+                        doctrines_by_character[character_data["character_id"]][name] = (
+                            doctrine
+                        )
 
             return [
                 schema.CharacterDoctrines(

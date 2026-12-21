@@ -4,11 +4,6 @@
 import json
 from http import HTTPStatus
 
-# Third Party
-# AA EVE SDE Factory
-from evesde_factory.allianceauth import EveCharacterFactory
-from evesde_factory.utils import add_character_to_user
-
 # Django
 from django.core.cache import cache
 from django.urls import reverse
@@ -17,6 +12,9 @@ from django.urls import reverse
 from allianceauth.tests.auth_utils import AuthUtils
 
 # Alliance Auth (External Libs)
+# AA EVE SDE Factory
+from evesde_factory.allianceauth import EveCharacterFactory
+from evesde_factory.utils import add_character_to_user
 from eveuniverse.models import EveType
 from memberaudit.models import CharacterSkill
 

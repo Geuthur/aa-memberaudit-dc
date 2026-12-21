@@ -4,14 +4,12 @@
 import json
 from http import HTTPStatus
 
-# Third Party
-# AA EVE SDE Factory
-from evesde_factory.allianceauth import UserFactory
-
 # Django
 from django.urls import reverse
 
 # Alliance Auth (External Libs)
+# AA EVE SDE Factory
+from evesde_factory.allianceauth import UserFactory
 from eveuniverse.models import EveType
 
 # AA Memberaudit Doctrine Checker
