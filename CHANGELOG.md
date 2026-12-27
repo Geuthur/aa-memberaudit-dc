@@ -28,11 +28,13 @@ Section Order:
 
 <!-- Your changes go here -->
 
+## [0.7.2] - 2026-12-27
+
 ### Changed
 
-- [CHANGE] The translation scanner strips TypeScript with Vite; the unmaintained `i18next-scanner-typescript` is removed
-- [CHANGE] CI: pull requests test the required combinations and Python 3.14 (6 jobs instead of 16); all combinations and Alliance Auth 6 run weekly, by hand and in release pull requests
-- [CHANGE] Ruff replaces flake8, isort, black, pyupgrade, yesqa, black-disable-checker, pygrep-hooks and the pre-commit hooks `check-ast`, `debug-statements` and `check-builtin-literals`; `.flake8` and `.isort.cfg` move to `.ruff.toml`; pylint runs on all CPU cores (`--jobs=0`)
+- The translation scanner strips TypeScript with Vite; the unmaintained `i18next-scanner-typescript` is removed
+- CI: pull requests test the required combinations and Python 3.14 (6 jobs instead of 16); all combinations and Alliance Auth 6 run weekly, by hand and in release pull requests
+- Ruff replaces flake8, isort, black, pyupgrade, yesqa, black-disable-checker, pygrep-hooks and the pre-commit hooks `check-ast`, `debug-statements` and `check-builtin-literals`; `.flake8` and `.isort.cfg` move to `.ruff.toml`; pylint runs on all CPU cores (`--jobs=0`)
 
 ## [0.7.1] - 2026-12-20
 
@@ -365,4 +367,5 @@ Section Order:
 [0.6.0]: https://github.com/Geuthur/aa-memberaudit-dc/compare/v0.5.0...v0.6.0 "v0.6.0"
 [0.7.0]: https://github.com/Geuthur/aa-memberaudit-dc/compare/v0.6.0...v0.7.0 "v0.7.0"
 [0.7.1]: https://github.com/Geuthur/aa-memberaudit-dc/compare/v0.7.0...v0.7.1 "v0.7.1"
-[in development]: https://github.com/Geuthur/aa-memberaudit-dc/compare/v0.7.1...HEAD "In Development"
+[0.7.2]: https://github.com/Geuthur/aa-memberaudit-dc/compare/v0.7.1...v0.7.2 "v0.7.2"
+[in development]: https://github.com/Geuthur/aa-memberaudit-dc/compare/v0.7.2...HEAD "In Development"
