@@ -3,16 +3,16 @@
 # This file is distributed under the same license as the PACKAGE package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
-#, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: AA Memberaudit Doctrine Checker \n"
+"Project-Id-Version: AA Memberaudit Doctrine Checker\n"
 "Report-Msgid-Bugs-To: https://weblate.geuthur.de/projects/allianceauth/aa-"
 "memberaudit-dc/\n"
-"POT-Creation-Date: 2026-12-09 13:37+0100\n"
+"POT-Creation-Date: 2026-12-27 19:15+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language-Team: Ukrainian <https://weblate.geuthur.de/projects/allianceauth/"
+"aa-memberaudit-dc/uk/>\n"
 "Language: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
